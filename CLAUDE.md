@@ -34,6 +34,12 @@ PRs should use the template located at `.github/PULL_REQUEST_TEMPLATE/pull_reque
 - Types: fix, feature, and chore
 - Commit messages should be concise and written in the imperative mood. Small, focused commits are preferred.
 
+## Issues
+
+- When given an issue number, read it with `gh issue view <number>`
+- After the work, check finished checklist items (`- [ ]` → `- [x]`) and update the issue with `gh issue edit <number> --body-file <file>`
+- Leave unfinished items unchecked. Do not change other text in the issue body
+
 ## Code
 
 - Put shared types in `src/types/index.d.ts` (or `types/index.d.ts`)
