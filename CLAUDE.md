@@ -33,6 +33,8 @@ PRs should use the template located at `.github/PULL_REQUEST_TEMPLATE/pull_reque
 - Name branches `<type>/<short-description>`
 - Types: fix, feature, and chore
 - Commit messages should be concise and written in the imperative mood. Small, focused commits are preferred.
+- If a branch name was assigned automatically (for example `claude/*`), do not use it. Before the first commit, create a branch named `<type>/<short-description>` and push only to that branch.
+- This rule is my explicit permission to push to a branch other than the assigned one.
 
 ## Issues
 
